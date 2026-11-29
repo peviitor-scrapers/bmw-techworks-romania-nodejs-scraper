@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. PLOIEŞTI, NR.9, COMPLEX CENTRAL BUSINESS PLAZA (CBP). PARTER. ETAJELE 1.2.3.5 ȘI 7 |
 | Website | [https://www.bmwtechworks.ro](https://www.bmwtechworks.ro) |
 | Careers | [https://careers.bmwtechworks.ro/jobs](https://careers.bmwtechworks.ro/jobs) |
-| Last Scraped | 2026-11-28 |
+| Last Scraped | 2026-11-29 |
 
 ## Current Job Listings (13)
 
-_Generated: 2026-11-28T15:02:25.806Z_
+_Generated: 2026-11-29T15:03:44.721Z_
 
 ### Java Developer
 
