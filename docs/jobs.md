@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. PLOIEŞTI, NR.9, COMPLEX CENTRAL BUSINESS PLAZA (CBP). PARTER. ETAJELE 1.2.3.5 ȘI 7 |
 | Website | [https://www.bmwtechworks.ro](https://www.bmwtechworks.ro) |
 | Careers | [https://careers.bmwtechworks.ro/jobs](https://careers.bmwtechworks.ro/jobs) |
-| Last Scraped | 2026-12-08 |
+| Last Scraped | 2026-12-09 |
 
-## Current Job Listings (13)
+## Current Job Listings (14)
 
-_Generated: 2026-12-08T17:40:32.020Z_
+_Generated: 2026-12-09T19:58:12.005Z_
 
 ### Java Developer
 
@@ -37,6 +37,14 @@ _Generated: 2026-12-08T17:40:32.020Z_
 - **URL:** [https://careers.bmwtechworks.ro/jobs/8606884-linux-operation-specialist](https://careers.bmwtechworks.ro/jobs/8606884-linux-operation-specialist)
 - **Work Mode:** hybrid
 - **Location:** Cluj-Napoca
+- **Status:** scraped
+
+### Industrial Automation & Embedded Systems Engineer
+
+- **URL:** [https://careers.bmwtechworks.ro/jobs/8528985-industrial-automation-embedded-systems-engineer](https://careers.bmwtechworks.ro/jobs/8528985-industrial-automation-embedded-systems-engineer)
+- **Work Mode:** hybrid
+- **Location:** Cluj-Napoca
+- **Tags:** it, embedded
 - **Status:** scraped
 
 ### Platform Engineer with Genesys
