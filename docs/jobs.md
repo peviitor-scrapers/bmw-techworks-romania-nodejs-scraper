@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. PLOIEŞTI, NR.9, COMPLEX CENTRAL BUSINESS PLAZA (CBP). PARTER. ETAJELE 1.2.3.5 ȘI 7 |
 | Website | [https://www.bmwtechworks.ro](https://www.bmwtechworks.ro) |
 | Careers | [https://careers.bmwtechworks.ro/jobs](https://careers.bmwtechworks.ro/jobs) |
-| Last Scraped | 2026-12-15 |
+| Last Scraped | 2026-12-16 |
 
-## Current Job Listings (13)
+## Current Job Listings (15)
 
-_Generated: 2026-12-15T00:32:45.382Z_
+_Generated: 2026-12-16T01:55:04.756Z_
 
 ### Java Developer
 
@@ -22,6 +22,14 @@ _Generated: 2026-12-15T00:32:45.382Z_
 - **Work Mode:** hybrid
 - **Location:** Cluj-Napoca
 - **Tags:** it, java
+- **Status:** scraped
+
+### Test and Defect Manager
+
+- **URL:** [https://careers.bmwtechworks.ro/jobs/8886761-test-and-defect-manager](https://careers.bmwtechworks.ro/jobs/8886761-test-and-defect-manager)
+- **Work Mode:** hybrid
+- **Location:** Cluj-Napoca
+- **Tags:** management, testing
 - **Status:** scraped
 
 ### Data Engineer with AWS
@@ -58,6 +66,14 @@ _Generated: 2026-12-15T00:32:45.382Z_
 ### Infrastructure Engineer
 
 - **URL:** [https://careers.bmwtechworks.ro/jobs/7924260-infrastructure-engineer](https://careers.bmwtechworks.ro/jobs/7924260-infrastructure-engineer)
+- **Work Mode:** hybrid
+- **Location:** Cluj-Napoca
+- **Tags:** it
+- **Status:** scraped
+
+### MuleSoft Developer UPSKILL
+
+- **URL:** [https://careers.bmwtechworks.ro/jobs/7841453-mulesoft-developer-upskill](https://careers.bmwtechworks.ro/jobs/7841453-mulesoft-developer-upskill)
 - **Work Mode:** hybrid
 - **Location:** Cluj-Napoca
 - **Tags:** it
