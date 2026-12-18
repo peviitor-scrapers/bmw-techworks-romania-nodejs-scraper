@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. PLOIEŞTI, NR.9, COMPLEX CENTRAL BUSINESS PLAZA (CBP). PARTER. ETAJELE 1.2.3.5 ȘI 7 |
 | Website | [https://www.bmwtechworks.ro](https://www.bmwtechworks.ro) |
 | Careers | [https://careers.bmwtechworks.ro/jobs](https://careers.bmwtechworks.ro/jobs) |
-| Last Scraped | 2026-12-17 |
+| Last Scraped | 2026-12-18 |
 
 ## Current Job Listings (15)
 
-_Generated: 2026-12-17T12:22:46.683Z_
+_Generated: 2026-12-18T11:59:06.587Z_
 
 ### Java Developer
 
@@ -79,12 +79,11 @@ _Generated: 2026-12-17T12:22:46.683Z_
 - **Tags:** it
 - **Status:** scraped
 
-### Chief Compliance Officer
+### Compliance Officer
 
-- **URL:** [https://careers.bmwtechworks.ro/jobs/7736754-chief-compliance-officer](https://careers.bmwtechworks.ro/jobs/7736754-chief-compliance-officer)
+- **URL:** [https://careers.bmwtechworks.ro/jobs/7736754-compliance-officer](https://careers.bmwtechworks.ro/jobs/7736754-compliance-officer)
 - **Work Mode:** hybrid
 - **Location:** Cluj-Napoca
-- **Tags:** management
 - **Status:** scraped
 
 ### Senior Angular Developer
