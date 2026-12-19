@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. PLOIEŞTI, NR.9, COMPLEX CENTRAL BUSINESS PLAZA (CBP). PARTER. ETAJELE 1.2.3.5 ȘI 7 |
 | Website | [https://www.bmwtechworks.ro](https://www.bmwtechworks.ro) |
 | Careers | [https://careers.bmwtechworks.ro/jobs](https://careers.bmwtechworks.ro/jobs) |
-| Last Scraped | 2026-12-18 |
+| Last Scraped | 2026-12-19 |
 
-## Current Job Listings (15)
+## Current Job Listings (16)
 
-_Generated: 2026-12-18T11:59:06.587Z_
+_Generated: 2026-12-19T11:30:13.242Z_
 
 ### Java Developer
 
@@ -22,6 +22,13 @@ _Generated: 2026-12-18T11:59:06.587Z_
 - **Work Mode:** hybrid
 - **Location:** Cluj-Napoca
 - **Tags:** it, java
+- **Status:** scraped
+
+### Trailblazers Day 2027
+
+- **URL:** [https://careers.bmwtechworks.ro/jobs/8895797-trailblazers-day-2027](https://careers.bmwtechworks.ro/jobs/8895797-trailblazers-day-2027)
+- **Work Mode:** hybrid
+- **Location:** Cluj-Napoca
 - **Status:** scraped
 
 ### Test and Defect Manager
