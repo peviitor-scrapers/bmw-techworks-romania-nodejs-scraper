@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. PLOIEŞTI, NR.9, COMPLEX CENTRAL BUSINESS PLAZA (CBP). PARTER. ETAJELE 1.2.3.5 ȘI 7 |
 | Website | [https://www.bmwtechworks.ro](https://www.bmwtechworks.ro) |
 | Careers | [https://careers.bmwtechworks.ro/jobs](https://careers.bmwtechworks.ro/jobs) |
-| Last Scraped | 2026-12-21 |
+| Last Scraped | 2026-12-22 |
 
-## Current Job Listings (16)
+## Current Job Listings (17)
 
-_Generated: 2026-12-21T14:15:07.519Z_
+_Generated: 2026-12-22T13:29:35.634Z_
 
 ### Java Developer
 
@@ -22,6 +22,13 @@ _Generated: 2026-12-21T14:15:07.519Z_
 - **Work Mode:** hybrid
 - **Location:** Cluj-Napoca
 - **Tags:** it, java
+- **Status:** scraped
+
+### Application Configuration Specialist
+
+- **URL:** [https://careers.bmwtechworks.ro/jobs/8934102-application-configuration-specialist](https://careers.bmwtechworks.ro/jobs/8934102-application-configuration-specialist)
+- **Work Mode:** hybrid
+- **Location:** Cluj-Napoca
 - **Status:** scraped
 
 ### Trailblazers Day 2027
